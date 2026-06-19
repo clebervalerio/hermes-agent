@@ -26,6 +26,18 @@ export const LOCALE_OPTIONS = [
     name: '日本語',
     englishName: 'Japanese',
     configValue: 'ja'
+  },
+  {
+    id: 'pt',
+    name: 'Português (PT)',
+    englishName: 'Portuguese (Portugal)',
+    configValue: 'pt'
+  },
+  {
+    id: 'pt-br',
+    name: 'Português (BR)',
+    englishName: 'Portuguese (Brazil)',
+    configValue: 'pt-br'
   }
 ] as const satisfies readonly { configValue: string; englishName: string; id: Locale; name: string }[]
 
@@ -62,7 +74,17 @@ const LOCALE_ALIASES: Record<string, Locale> = {
   zh_hant_hk: 'zh-hant',
   ja: 'ja',
   'ja-jp': 'ja',
-  ja_jp: 'ja'
+  ja_jp: 'ja',
+  pt: 'pt',
+  'pt-pt': 'pt',
+  pt_pt: 'pt',
+  'pt-br': 'pt-br',
+  pt_br: 'pt-br',
+  portuguese: 'pt',
+  'português': 'pt',
+  portugues: 'pt',
+  brazilian: 'pt-br',
+  brasileiro: 'pt-br'
 }
 
 export function isLocale(value: unknown): value is Locale {
